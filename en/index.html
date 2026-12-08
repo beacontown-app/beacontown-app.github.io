@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beacon Town | Every step builds your town</title>
+<meta name="description" content="Beacon Town is a cozy walking game: log your mood or sleep, take a breath, or go for a walk to light the lighthouse and grow your own seaside town. No rankings, no guilt, and no route tracking.">
+<link rel="canonical" href="https://beacontown.app/en/">
+<link rel="alternate" hreflang="zh-Hant" href="https://beacontown.app/">
+<link rel="alternate" hreflang="en" href="https://beacontown.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://beacontown.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Beacon Town | Every step builds your town">
+<meta property="og:description" content="Take care of yourself to light the lighthouse and grow your town. No rankings, no guilt.">
+<meta property="og:image" content="https://beacontown.app/img/hero-town.png">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="../img/icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Beacon Town", "alternateName": "燈塔小鎮", "applicationCategory": "GameApplication", "operatingSystem": "iOS, Android", "inLanguage": ["zh-Hant", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "TWD"}, "description": "A cozy walking and town-building game: self-care (mood, sleep, breathing, walking) lights the lighthouse and grows your town. No rankings, no guilt.", "url": "https://beacontown.app/en/", "publisher": {"@type": "Organization", "name": "人間演算法", "email": "support@beacontown.app", "url": "https://beacontown.app/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is Beacon Town different from other walking games?", "acceptedAnswer": {"@type": "Answer", "text": "Taking care of yourself (logging your mood or sleep, a breathing exercise, a walk) lights up the lighthouse and grows your own town. No rankings, no guilt, and we never record the routes you walk."}}, {"@type": "Question", "name": "Is Beacon Town free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, it's free to download and play. Lighthouse light only comes from self-care actions; it can't be bought with money or earned by watching ads."}}, {"@type": "Question", "name": "Does Beacon Town track where I go?", "acceptedAnswer": {"@type": "Answer", "text": "No precise location or walking routes are stored. Only rough areas of about 200 m are stored. Nothing near where your walk ends is recorded, and flowers near where it starts are visible only to you."}}, {"@type": "Question", "name": "Who gets my mood and sleep data?", "acceptedAnswer": {"@type": "Answer", "text": "It is never used for ads or analytics, and never shared with or sold to any company. Your data lives on your phone; with cloud sync on, it is backed up only to your own account, and you can fully delete your account in the app at any time."}}, {"@type": "Question", "name": "What if I can't play every day?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing bad happens. There are no streaks that reset, your buddy never gets sick or sad, and everything is waiting when you come back."}}, {"@type": "Question", "name": "Where can I play, and on which phones?", "acceptedAnswer": {"@type": "Answer", "text": "The first release is available in Taiwan, Hong Kong and Macau on iPhone and Android, in Traditional Chinese and English. Ages 13+; ages 13–17 need a parent's consent."}}, {"@type": "Question", "name": "Is Beacon Town a medical or therapy app?", "acceptedAnswer": {"@type": "Answer", "text": "No. Beacon Town offers a space for self-reflection and relaxation and does not replace professional help. Helpline links are always available in the app and on this site."}}]}</script>
+<style>
+:root{--bg:#FFF8EC;--sand:#F3EAD8;--ink:#4A3A2C;--muted:#7A6352;--pine:#276B5B;--dusk:#2B3550;--lamp:#F5C04E;--sage:#C9DDB0;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;line-height:1.75;font-size:17px}
+h1,h2,h3,.btn,.nav a{font-family:"GenSen","PingFang TC",sans-serif;font-weight:normal;line-height:1.35}
+a{color:var(--pine)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"GenSen",sans-serif;font-size:19px}
+.nav .brand img{width:36px;height:36px;border-radius:9px}
+.nav .lang{font-size:15px}
+.hero{background:linear-gradient(180deg,#FFE7B8 0%,#FFF3DE 70%,var(--bg) 100%);padding:28px 0 40px;text-align:center}
+.hero h1{font-size:clamp(30px,6vw,52px);margin:12px 0 10px;color:var(--dusk)}
+.hero p.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:620px;margin:0 auto 22px}
+.hero img.town{width:100%;max-width:820px;height:auto;display:block;margin:10px auto 0}
+.beta{display:inline-block;margin:14px 0 4px;padding:10px 18px;border-radius:14px;background:#fff;border:1.5px solid var(--lamp);color:var(--ink);text-decoration:none;font-size:16px}
+.beta b{color:var(--pine)}
+.stores{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;background:var(--dusk);color:#FFF9F0;text-decoration:none;font-size:17px}
+.btn.soon{opacity:.85;cursor:default}
+.note{font-size:14px;color:var(--muted);margin-top:8px}
+section{padding:48px 0}
+section h2{font-size:clamp(24px,4vw,32px);text-align:center;margin:0 0 8px;color:var(--dusk)}
+section .sub{text-align:center;color:var(--muted);margin:0 auto 28px;max-width:620px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border-radius:22px;padding:22px;box-shadow:0 2px 0 rgba(74,58,44,.06)}
+.card h3{margin:0 0 6px;font-size:21px}
+.card p{margin:0;color:var(--muted)}
+.shot{aspect-ratio:9/19.5;background:var(--sand);border-radius:18px;margin-bottom:14px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+.light{background:var(--dusk);color:#FFF9F0}
+.light h2{color:#FFF9F0}.light .sub{color:#E6E1F2}
+.beams{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;max-width:820px;margin:0 auto}
+.beam{border:1.5px solid rgba(245,192,78,.55);border-radius:18px;padding:16px;text-align:center}
+.beam b{display:block;color:var(--lamp);font-family:"GenSen",sans-serif;font-weight:normal;font-size:19px}
+.callout{max-width:720px;margin:24px auto 0;text-align:center;font-size:18px}
+.callout strong{color:var(--lamp)}
+.list{max-width:720px;margin:0 auto;padding:0;list-style:none}
+.list li{background:var(--card);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+.list li b{color:var(--pine)}
+details{background:var(--card);border-radius:16px;padding:14px 18px;margin:0 auto 10px;max-width:760px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--muted)}
+footer{background:var(--sand);padding:32px 0 48px;font-size:15px;color:var(--muted)}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:12px}
+.help{background:#fff;border-left:4px solid var(--lamp);border-radius:12px;padding:12px 16px;margin:14px 0}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="./"><img src="../img/icon.png" alt="">Beacon Town</a>
+      <a class="lang" href="../" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+    </nav>
+    <h1>Every step<br>builds your town</h1>
+    <p class="lead">Log your mood, get a good night's sleep, take a few breaths, or head out for a walk. Every little moment of self-care lights up the lighthouse, and your seaside town slowly comes to life.</p>
+    <div class="stores">
+      <span class="btn soon" aria-disabled="true">App Store · Coming soon</span>
+      <span class="btn soon" aria-disabled="true">Google Play · Coming soon</span>
+    </div>
+    <!-- 軟上架當天換成正式連結（App Store: https://apps.apple.com/app/id6823071167 ；Google Play: https://play.google.com/store/apps/details?id=app.beacontown ） -->
+    <p class="note">Free · iPhone &amp; Android · Taiwan, Hong Kong, Macau</p>
+    <!-- 封閉測試招募期間顯示；搶先試玩頁目前只有中文 -->
+    <a class="beta" href="../beta.html" hreflang="zh-Hant">Try it early: join the iPhone &amp; Android beta (page in Chinese) →</a>
+    <img class="town" src="../img/hero-town.png" width="700" height="437" alt="An isometric seaside town with a red-and-white lighthouse on the cape, a harbor, little houses along the main street and an observatory on the hill">
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Walk, build, and bring a buddy</h2>
+    <p class="sub">A cozy walking game and a town builder in one. Self-care is what powers your town.</p>
+    <div class="grid3">
+      <div class="card"><h3>Walk and plant flowers</h3><p>Head out with your buddy and flowers bloom along the way. Mornings, evenings, rainy days and each season bring different flowers. Steps around the house count too.</p></div>
+      <div class="card"><h3>Be the mayor</h3><p>The brighter the lighthouse, the more you can build. A garden square, a seaside pavilion, a greenhouse, a bandstand… choose what comes next and decorate the town your way.</p></div>
+      <div class="card"><h3>A buddy by your side</h3><p>Your round little buddy walks with you, goes on trips and brings back postcards. It even remembers the farthest walk you took together.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <h2>How the lighthouse lights up</h2>
+    <p class="sub">Up to 4 beams of light a day, and only self-care can light them.</p>
+    <div class="beams">
+      <div class="beam"><b>Log your mood</b>Is today sunny or a little rainy?</div>
+      <div class="beam"><b>Log your sleep</b>How did you sleep last night?</div>
+      <div class="beam"><b>Take a breath</b>A one-minute breather or a gratitude note</div>
+      <div class="beam"><b>Walk 2,000 steps</b>Walks, commutes and pottering at home all count</div>
+    </div>
+    <p class="callout">Lighthouse light <strong>can't be bought and can't be earned by watching ads</strong>. Your town grows only as you take care of yourself.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>No rankings. No guilt.</h2>
+    <p class="sub">This town never nags you.</p>
+    <ul class="list">
+      <li><b>No rankings</b>: no step leaderboards. You only walk alongside yesterday's you.</li>
+      <li><b>No resets</b>: no streaks that break. Take a few days off and pick up where you left off.</li>
+      <li><b>No nagging</b>: no "you haven't been here in days" messages. Notifications only bring good news.</li>
+      <li><b>Your buddy never gets sick or sad</b>: it's doing just fine while you're away.</li>
+    </ul>
+  </div>
+</section>
+
+<section style="background:var(--sand)">
+  <div class="wrap">
+    <h2>Your data stays with you</h2>
+    <p class="sub">What we never store, we can never hand over.</p>
+    <ul class="list">
+      <li><b>We never record your route</b>: only rough areas of about 200 m are stored, never exact locations. Nothing near where your walk ends is recorded, and flowers near where it starts are visible only to you.</li>
+      <li><b>Your health data stays away from advertisers</b>: mood, sleep, steps and check-in results are never used for ads or analytics, and never shared with or sold to any company.</li>
+      <li><b>Backed up only to your own account</b>: once you sign in, backups of your mood, sleep and other records are stored in Google's Taiwan data centre, readable only by you. You can turn this off in the app, and if you don't sign in, everything stays on your phone.</li>
+      <li><b>Delete everything anytime</b>: delete your account in the app and your data on our servers goes with it, or email us and we'll do it within 30 days.</li>
+      <li><b>Independently made in Taiwan</b>: Beacon Town is made independently in Taiwan and has not been acquired by any other company.</li>
+    </ul>
+    <p class="note" style="text-align:center">Our <a href="../privacy-en.html">privacy policy</a> is the authoritative version; see it for details.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>FAQ</h2>
+    <p class="sub">&nbsp;</p>
+    <details open><summary>How is Beacon Town different from other walking games?</summary><p>Taking care of yourself (logging your mood or sleep, a breathing exercise, a walk) lights up the lighthouse and grows your own town. No rankings, no guilt, and we never record the routes you walk.</p></details>
+    <details><summary>Is Beacon Town free?</summary><p>Yes, it's free to download and play. Lighthouse light only comes from self-care actions; it can't be bought with money or earned by watching ads.</p></details>
+    <details><summary>Does Beacon Town track where I go?</summary><p>No precise location or walking routes are stored. Only rough areas of about 200 m are stored. Nothing near where your walk ends is recorded, and flowers near where it starts are visible only to you.</p></details>
+    <details><summary>Who gets my mood and sleep data?</summary><p>It is never used for ads or analytics, and never shared with or sold to any company. Your data lives on your phone; with cloud sync on, it is backed up only to your own account, and you can fully delete your account in the app at any time.</p></details>
+    <details><summary>What if I can't play every day?</summary><p>Nothing bad happens. There are no streaks that reset, your buddy never gets sick or sad, and everything is waiting when you come back.</p></details>
+    <details><summary>Where can I play, and on which phones?</summary><p>The first release is available in Taiwan, Hong Kong and Macau on iPhone and Android, in Traditional Chinese and English. Ages 13+; ages 13–17 need a parent's consent.</p></details>
+    <details><summary>Is Beacon Town a medical or therapy app?</summary><p>No. Beacon Town offers a space for self-reflection and relaxation and does not replace professional help. Helpline links are always available in the app and on this site.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="../blog/" hreflang="zh-Hant">Blog (Chinese)</a><a href="../privacy-en.html">Privacy policy</a><a href="../support.html">Support</a><a href="mailto:support@beacontown.app">support@beacontown.app</a><a href="../" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+    </div>
+    <div class="help"><b>Need help now?</b> Find a free helpline near you at <a href="https://findahelpline.com">findahelpline.com</a>. If you are in immediate danger, call your local emergency number (Taiwan 110, ambulance 119; Hong Kong and Macau 999).</div>
+    <p>Beacon Town offers a space for self-reflection and relaxation. It is not a medical service and does not replace professional help.</p>
+  </div>
+</footer>
+</body>
+</html>

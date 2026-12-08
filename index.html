@@ -1,6 +1,180 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>燈塔小鎮 Beacon Town</title><style>body{margin:0;background:#F5F3EA;color:#3F5A4C;font-family:"PingFang TC","Noto Sans TC",sans-serif;line-height:1.75}main{max-width:720px;margin:0 auto;padding:40px 22px 80px}h1,h2{font-family:"Noto Serif TC","Songti TC",serif;line-height:1.4}h2{margin-top:32px;font-size:20px}a{color:#3F5A4C}table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid #E3EADF;padding:8px 10px;text-align:left;vertical-align:top}th{background:#E3EADF}.muted{color:#5F7068;font-size:14px}</style></head><body><main>
-<h1>燈塔小鎮 Beacon Town</h1>
-<p>出門走走，讓燈塔亮起來。帶著夥伴散步、沿路種花，記下散步前後的心情；每一個照顧自己的小時刻，都會讓小鎮的燈塔亮一點。</p>
-<p><a href="privacy.html">隱私政策</a>　·　<a href="support.html">客服與聯絡</a></p>
-<p class="muted">燈塔小鎮提供自我覺察與放鬆的體驗，不是醫療服務，也不能取代專業協助。由人間演算法製作。</p>
-</main></body></html>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>燈塔小鎮 Beacon Town｜你的每一步，都在蓋一座小鎮</title>
+<meta name="description" content="燈塔小鎮是一款療癒散步遊戲：記心情、睡眠、做呼吸練習或出門走走，就能點亮燈塔、蓋起自己的海邊小鎮。不排名、不用罪惡感，也不記錄你走過的路線。">
+<link rel="canonical" href="https://beacontown.app/">
+<link rel="alternate" hreflang="zh-Hant" href="https://beacontown.app/">
+<link rel="alternate" hreflang="en" href="https://beacontown.app/en/">
+<link rel="alternate" hreflang="x-default" href="https://beacontown.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="燈塔小鎮｜你的每一步，都在蓋一座小鎮">
+<meta property="og:description" content="照顧自己就能點亮燈塔、蓋自己的小鎮。不排名、不用罪惡感。">
+<meta property="og:image" content="https://beacontown.app/img/hero-town.png">
+<meta property="og:locale" content="zh_TW">
+<link rel="icon" href="img/icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"燈塔小鎮 Beacon Town","alternateName":"Beacon Town","applicationCategory":"GameApplication","operatingSystem":"iOS, Android","inLanguage":["zh-Hant","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"description":"療癒散步＋經營小鎮遊戲：照顧自己（心情、睡眠、呼吸、散步）點亮燈塔、蓋自己的小鎮；不排名、不用罪惡感。","url":"https://beacontown.app/","publisher":{"@type":"Organization","name":"人間演算法","email":"support@beacontown.app","url":"https://beacontown.app/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"燈塔小鎮跟其他散步遊戲有什麼不同？","acceptedAnswer":{"@type":"Answer","text":"照顧自己（記心情、睡眠、做呼吸練習、出門散步）就能點亮燈塔、蓋自己的小鎮；不排名、不用罪惡感，也不記錄你走過的路線。"}},
+{"@type":"Question","name":"燈塔小鎮要花錢嗎？","acceptedAnswer":{"@type":"Answer","text":"免費下載、免費遊玩。燈塔光只能靠照顧自己的行動點亮，花錢或看廣告都買不到。"}},
+{"@type":"Question","name":"燈塔小鎮會記錄我去過哪裡嗎？","acceptedAnswer":{"@type":"Answer","text":"不會記錄精確位置和散步路線。伺服器只存約 200 公尺的大略格子；散步終點附近不記錄，起點附近的花只有你自己看得到。"}},
+{"@type":"Question","name":"我的心情和睡眠資料會給誰？","acceptedAnswer":{"@type":"Answer","text":"不會用在廣告或分析工具，也不提供或出售給任何公司。資料存在你的手機，開啟雲端同步時只備份到你自己的帳號，你可以隨時在 App 裡完整刪除帳號。"}},
+{"@type":"Question","name":"不能每天玩會怎樣？","acceptedAnswer":{"@type":"Answer","text":"不會怎樣。燈塔小鎮沒有會歸零的連續天數，夥伴也不會生病或難過，回來時一切都還在。"}},
+{"@type":"Question","name":"在哪些地區、哪些手機可以玩？","acceptedAnswer":{"@type":"Answer","text":"第一版在台灣、香港、澳門上架，支援 iPhone 與 Android，語言有繁體中文與英文。13 歲以上可以使用，13 到 17 歲需要家長同意。"}},
+{"@type":"Question","name":"燈塔小鎮是醫療或心理治療 App 嗎？","acceptedAnswer":{"@type":"Answer","text":"不是。燈塔小鎮提供自我覺察與放鬆的體驗，不能取代專業協助。需要幫助時，App 和官網都有求助專線。"}}
+]}
+</script>
+<style>
+:root{--bg:#FFF8EC;--sand:#F3EAD8;--ink:#4A3A2C;--muted:#7A6352;--pine:#276B5B;--dusk:#2B3550;--lamp:#F5C04E;--sage:#C9DDB0;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;line-height:1.75;font-size:17px}
+h1,h2,h3,.btn,.nav a{font-family:"GenSen","PingFang TC",sans-serif;font-weight:normal;line-height:1.35}
+a{color:var(--pine)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"GenSen",sans-serif;font-size:19px}
+.nav .brand img{width:36px;height:36px;border-radius:9px}
+.nav .lang{font-size:15px}
+.hero{background:linear-gradient(180deg,#FFE7B8 0%,#FFF3DE 70%,var(--bg) 100%);padding:28px 0 40px;text-align:center}
+.hero h1{font-size:clamp(30px,6vw,52px);margin:12px 0 10px;color:var(--dusk)}
+.hero p.lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:620px;margin:0 auto 22px}
+.hero img.town{width:100%;max-width:820px;height:auto;display:block;margin:10px auto 0}
+.beta{display:inline-block;margin:14px 0 4px;padding:10px 18px;border-radius:14px;background:#fff;border:1.5px solid var(--lamp);color:var(--ink);text-decoration:none;font-size:16px}
+.beta b{color:var(--pine)}
+.stores{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;background:var(--dusk);color:#FFF9F0;text-decoration:none;font-size:17px}
+.btn.soon{opacity:.85;cursor:default}
+.note{font-size:14px;color:var(--muted);margin-top:8px}
+section{padding:48px 0}
+section h2{font-size:clamp(24px,4vw,32px);text-align:center;margin:0 0 8px;color:var(--dusk)}
+section .sub{text-align:center;color:var(--muted);margin:0 auto 28px;max-width:620px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border-radius:22px;padding:22px;box-shadow:0 2px 0 rgba(74,58,44,.06)}
+.card h3{margin:0 0 6px;font-size:21px}
+.card p{margin:0;color:var(--muted)}
+.shot{aspect-ratio:9/19.5;background:var(--sand);border-radius:18px;margin-bottom:14px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px}
+.light{background:var(--dusk);color:#FFF9F0}
+.light h2{color:#FFF9F0}.light .sub{color:#E6E1F2}
+.beams{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;max-width:820px;margin:0 auto}
+.beam{border:1.5px solid rgba(245,192,78,.55);border-radius:18px;padding:16px;text-align:center}
+.beam b{display:block;color:var(--lamp);font-family:"GenSen",sans-serif;font-weight:normal;font-size:19px}
+.callout{max-width:720px;margin:24px auto 0;text-align:center;font-size:18px}
+.callout strong{color:var(--lamp)}
+.list{max-width:720px;margin:0 auto;padding:0;list-style:none}
+.list li{background:var(--card);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+.list li b{color:var(--pine)}
+details{background:var(--card);border-radius:16px;padding:14px 18px;margin:0 auto 10px;max-width:760px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--muted)}
+footer{background:var(--sand);padding:32px 0 48px;font-size:15px;color:var(--muted)}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:12px}
+.help{background:#fff;border-left:4px solid var(--lamp);border-radius:12px;padding:12px 16px;margin:14px 0}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="/"><img src="img/icon.png" alt="">燈塔小鎮</a>
+      <a class="lang" href="en/" hreflang="en" lang="en">English</a>
+    </nav>
+    <h1>你的每一步，<br>都在蓋一座小鎮</h1>
+    <p class="lead">記下心情、睡個好覺、做幾次呼吸，或出門走走——每一個照顧自己的小時刻，都會點亮燈塔，讓你的海邊小鎮慢慢熱鬧起來。</p>
+    <div class="stores">
+      <span class="btn soon" aria-disabled="true">App Store 即將上架</span>
+      <span class="btn soon" aria-disabled="true">Google Play 即將上架</span>
+    </div>
+    <!-- 軟上架當天換成正式連結（App Store: https://apps.apple.com/app/id6823071167 ；Google Play: https://play.google.com/store/apps/details?id=app.beacontown ）；開了預先註冊／預購後，上架前就可以先換 -->
+    <p class="note">免費下載・iPhone 與 Android・台灣、香港、澳門</p>
+    <!-- 封閉測試招募期間顯示（聖誕招募，到測試結束為止）；軟上架後拿掉 -->
+    <a class="beta" href="beta.html">現在可以<b>搶先試玩</b>：iPhone 與 Android 封閉測試招募中 →</a>
+    <!-- 主視覺：暫用等角地圖預覽圖，正式素材由分區 2 提供 -->
+    <img class="town" src="img/hero-town.png" width="700" height="437" alt="等角視角的海邊小鎮：岬角上的紅白燈塔、港口、大街上的小房子和小山上的天文台">
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>散步、蓋小鎮、陪夥伴</h2>
+    <p class="sub">療癒散步和經營小鎮一起玩，照顧自己就是小鎮的能源。</p>
+    <div class="grid3">
+      <div class="card"><h3>走路種花</h3><p>帶著夥伴出門，走過的地方會開出花。早晨、夜晚、雨天、不同季節，遇到的花都不一樣；在家走動的步數也算。</p></div>
+      <div class="card"><h3>當小鎮鎮長</h3><p>燈塔越亮，能蓋的建築越多。廣場花園、觀景涼亭、溫室、音樂台……決定先蓋哪一棟，再把小鎮佈置成你喜歡的樣子。</p></div>
+      <div class="card"><h3>陪你的夥伴</h3><p>圓滾滾的夥伴陪你散步、去旅行、帶明信片回來。牠會記得你們一起走過最遠的那一次。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="wrap">
+    <h2>燈塔怎麼亮起來</h2>
+    <p class="sub">每天最多 4 道燈塔光，只有照顧自己的行動才能點亮。</p>
+    <div class="beams">
+      <div class="beam"><b>記心情</b>今天的心情天氣是晴天還是小雨</div>
+      <div class="beam"><b>記睡眠</b>昨晚睡得好不好</div>
+      <div class="beam"><b>呼吸一下</b>一分鐘呼吸或一張感恩小紙條</div>
+      <div class="beam"><b>走滿 2,000 步</b>散步、通勤、在家走動都算</div>
+    </div>
+    <p class="callout">燈塔光<strong>花錢買不到、看廣告也換不到</strong>。小鎮長多大，只看你有沒有好好照顧自己。</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>不排名，也不用罪惡感</h2>
+    <p class="sub">這座小鎮不會催你。</p>
+    <ul class="list">
+      <li><b>不排名</b>：不跟別人比步數，你只跟昨天的自己散步。</li>
+      <li><b>不會歸零</b>：沒有斷掉就重來的連續天數，休息幾天，回來接著走。</li>
+      <li><b>不催你</b>：不會傳「你已經好幾天沒來了」，通知只報好消息。</li>
+      <li><b>夥伴不會生病難過</b>：你不在的時候，牠也過得好好的。</li>
+    </ul>
+  </div>
+</section>
+
+<section style="background:var(--sand)">
+  <div class="wrap">
+    <h2>你的資料，留在你身邊</h2>
+    <p class="sub">我們沒存的東西，就不可能交給任何人。</p>
+    <ul class="list">
+      <li><b>不記錄你走過的路線</b>：只存約 200 公尺的大略格子，沒有精確位置；散步終點附近不記錄，起點附近的花只有你看得到。</li>
+      <li><b>健康資料不給廣告商</b>：心情、睡眠、步數、檢測結果不用在廣告或分析工具，也不提供或出售給任何公司。</li>
+      <li><b>只備份到你自己的帳號</b>：登入後，心情、睡眠等紀錄的雲端備份存在 Google 位於台灣的機房，只有你本人能讀取；可以在 App 裡關掉，沒登入時只存在你的手機。</li>
+      <li><b>隨時完整刪除</b>：在 App 裡就能刪除帳號，伺服器上的資料也一起刪掉；也可以來信，我們 30 天內完成。</li>
+      <li><b>台灣獨立製作</b>：燈塔小鎮在台灣獨立製作，沒有被其他公司收購。</li>
+    </ul>
+    <p class="note" style="text-align:center">以上以<a href="privacy.html">隱私政策</a>為準，詳細請見隱私政策。</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>常見問題</h2>
+    <p class="sub">&nbsp;</p>
+    <details open><summary>燈塔小鎮跟其他散步遊戲有什麼不同？</summary><p>照顧自己（記心情、睡眠、做呼吸練習、出門散步）就能點亮燈塔、蓋自己的小鎮；不排名、不用罪惡感，也不記錄你走過的路線。</p></details>
+    <details><summary>燈塔小鎮要花錢嗎？</summary><p>免費下載、免費遊玩。燈塔光只能靠照顧自己的行動點亮，花錢或看廣告都買不到。</p></details>
+    <details><summary>燈塔小鎮會記錄我去過哪裡嗎？</summary><p>不會記錄精確位置和散步路線。伺服器只存約 200 公尺的大略格子；散步終點附近不記錄，起點附近的花只有你自己看得到。</p></details>
+    <details><summary>我的心情和睡眠資料會給誰？</summary><p>不會用在廣告或分析工具，也不提供或出售給任何公司。資料存在你的手機，開啟雲端同步時只備份到你自己的帳號，你可以隨時在 App 裡完整刪除帳號。</p></details>
+    <details><summary>不能每天玩會怎樣？</summary><p>不會怎樣。燈塔小鎮沒有會歸零的連續天數，夥伴也不會生病或難過，回來時一切都還在。</p></details>
+    <details><summary>在哪些地區、哪些手機可以玩？</summary><p>第一版在台灣、香港、澳門上架，支援 iPhone 與 Android，語言有繁體中文與英文。13 歲以上可以使用，13 到 17 歲需要家長同意。</p></details>
+    <details><summary>燈塔小鎮是醫療或心理治療 App 嗎？</summary><p>不是。燈塔小鎮提供自我覺察與放鬆的體驗，不能取代專業協助。需要幫助時，App 和官網都有求助專線。</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="blog/">部落格</a><a href="beta.html">搶先試玩</a><a href="privacy.html">隱私政策</a><a href="support.html">客服與聯絡</a><a href="mailto:support@beacontown.app">support@beacontown.app</a><a href="en/" hreflang="en" lang="en">English</a>
+    </div>
+    <div class="help"><b>求助專線</b>：如果你現在需要幫助，可以到 <a href="https://findahelpline.com">findahelpline.com</a> 找所在地的免費求助專線；有立即危險請撥打當地緊急電話（台灣 110、救護 119；香港、澳門 999）。</div>
+    <p>燈塔小鎮提供自我覺察與放鬆的體驗，不是醫療服務，也不能取代專業協助。由人間演算法製作。</p>
+  </div>
+</footer>
+</body>
+</html>
